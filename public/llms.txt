@@ -1,0 +1,66 @@
+# פסטלה - בר מסעדה פסטה ויין — Generative Engine Optimization Map
+
+> ברוכים הבאים לפסטלה, פנינה איטלקית בלב הצפון הישן של תל אביב. אנו מגישים פסטה טרייה בעבודה יד, מנות עם אפשרויות טבעוניות ומנות ללא גלוטן, אנו מזמינים אתכם לחוות את הטעמים העשירים שמכינים השפים שלנו
+
+---
+
+## Pages
+
+### Home
+https://-a1f8c311.zappy5.app
+ברוכים הבאים לפסטלה, פנינה איטלקית בלב הצפון הישן של תל אביב. פסטה טרייה בעבודת יד, מנות טבעוניות וללא גלוטן, יינות איטלקיים נבחרים וחוויה קולינרית אותנטית.
+
+### Menu
+https://-a1f8c311.zappy5.app/menu
+גלו את התפריט המלא של פסטלה - פסטות קלאסיות ומיוחדות, מנות טבעוניות וללא גלוטן, ומבחר יינות איטלקיים נבחרים. כל המנות מוכנות טריות מבצק בעבודת יד.
+
+### About
+https://-a1f8c311.zappy5.app/about
+גלו את הסיפור מאחורי פסטלה - מאיטליה לתל אביב. הכירו את הצוות, הערכים והפילוסופיה הקולינרית שהופכת את פסטלה למסעדה מיוחדת. פסטה טרייה בעבודת יד מאז 2016.
+
+### Contact
+https://-a1f8c311.zappy5.app/contact
+הזמינו מקום בפסטלה - מסעדה איטלקית בלב תל אביב. פסטה טרייה בעבודת יד ויינות נבחרים. פרטי התקשרות, שעות פתיחה והוראות הגעה.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-a1f8c311.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-a1f8c311.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-a1f8c311.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About פסטלה - בר מסעדה פסטה ויין
+ברוכים הבאים לפסטלה, פנינה איטלקית בלב הצפון הישן של תל אביב. אנו מגישים פסטה טרייה בעבודה יד, מנות עם אפשרויות טבעוניות ומנות ללא גלוטן, אנו מזמינים אתכם לחוות את הטעמים העשירים שמכינים השפים שלנו
+
+## Services/Products
+- פסטה טרייה בעבודת יד
+- יין איכותי
+- מנות טבעוניות
+- מנות ללא גלוטן
+- אירועים
+
+## Target Audience
+- זוגות צעירים לארוחות ערב
+- חובבי יין ופסטה
+- אנשי עסקים לארוחות צהריים
+
+## Industry
+מסעדנות
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-a1f8c311.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-a1f8c311.zappy5.app/robots.txt
